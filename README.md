@@ -5,9 +5,7 @@
 
 可视化 PyTorch 模型设计器 — 像搭积木一样构建神经网络。
 
-## 🌐 在线体验
 
-**[https://xz6663.dpdns.org/](https://xz6663.dpdns.org/)**
 
 ## ✨ 功能特性
 
